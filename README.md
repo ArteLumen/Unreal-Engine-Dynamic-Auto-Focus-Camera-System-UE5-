@@ -27,7 +27,7 @@ A lightweight, performant **C++** and **Blueprint-compatible** Auto-Focus System
 #include "AutoCameraActor.generated.h"
 
 UCLASS()
-class YOURPROJECT_API AAutoCameraActor : public AActor
+class  AUTOFOCUS_API AAutoCameraActor : public AActor
 {
 	GENERATED_BODY()
 	
