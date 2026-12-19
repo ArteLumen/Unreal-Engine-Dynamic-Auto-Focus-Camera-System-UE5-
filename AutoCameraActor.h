@@ -6,7 +6,7 @@
 #include "AutoCameraActor.generated.h"
 
 UCLASS()
-class YOURPROJECT_API AAutoCameraActor : public AActor // <-- YOURPROJECT_API kısmını KENDİ PROJE ADINIZ_API yapın!
+class AUTOFOCUS_API  AAutoCameraActor : public AActor // <-- YOURPROJECT_API kısmını KENDİ PROJE ADINIZ_API yapın!
 {
 	GENERATED_BODY()
 	
